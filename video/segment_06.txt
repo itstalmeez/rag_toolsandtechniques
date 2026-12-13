@@ -1,0 +1,1 @@
+The RAG Workbench connects the pipeline to a document-based question. The source document appears beside the chat, and the learner chooses Vector, BM25, or Hybrid retrieval. The answer is presented with citations to the passages that support it. This makes source tracing visible rather than hidden.

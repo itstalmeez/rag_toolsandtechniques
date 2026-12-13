@@ -1,0 +1,2 @@
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/walkthrough_silent.mp4'
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/clips/09.mp4'

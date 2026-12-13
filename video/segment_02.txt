@@ -1,0 +1,1 @@
+The dashboard introduces the workspace and the complete RAG journey. A document becomes chunks, the chunks become vectors, relevant evidence is retrieved, and that evidence supports an answer. The dashboard also shows the working document, active labs, and recent experiment status.

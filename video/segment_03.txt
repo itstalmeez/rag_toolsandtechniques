@@ -1,0 +1,1 @@
+In the Chunking Lab, the learner adjusts chunk size and overlap. This demonstrates an important tradeoff. Smaller chunks can be more precise, while larger chunks preserve more surrounding context. Overlapping passages can prevent information from being cut off between chunks.

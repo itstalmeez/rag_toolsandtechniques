@@ -1,0 +1,1 @@
+The Retrieval Lab compares three approaches. Vector retrieval focuses on semantic similarity. BM25 emphasizes keyword relevance. Hybrid retrieval combines semantic and lexical ranking. The interface ranks sample passages and exposes match scores so learners can compare the approaches.

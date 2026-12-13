@@ -1,0 +1,1 @@
+The Pipeline Visualizer shows the complete workflow stage by stage. Upload, extraction, chunking, embedding, storage, querying, retrieval, context assembly, and answer generation can be played or stepped through. The Failure Detective also helps learners examine misses, oversized chunks, and missing knowledge.

@@ -1,0 +1,15 @@
+RAGScope is an interactive learning and experimentation platform for Retrieval-Augmented Generation. It turns the RAG pipeline from a set of abstract concepts into a visible, practical workflow. Students and developers can upload documents, inspect text processing, compare retrieval methods, and trace answers back to source passages.
+
+The dashboard introduces the workspace and the complete RAG journey. A document becomes chunks, the chunks become vectors, relevant evidence is retrieved, and that evidence supports an answer. The dashboard also shows the working document, active labs, and recent experiment status.
+
+In the Chunking Lab, the learner adjusts chunk size and overlap. This demonstrates an important tradeoff. Smaller chunks can be more precise, while larger chunks preserve more surrounding context. Overlapping passages can prevent information from being cut off between chunks.
+
+The Embedding Explorer presents the vector-space idea. Text is converted into numerical representations that place semantically related concepts close together. A learner can enter new text and compare its nearest concepts, gaining a practical view of semantic search.
+
+The Retrieval Lab compares three approaches. Vector retrieval focuses on semantic similarity. BM25 emphasizes keyword relevance. Hybrid retrieval combines semantic and lexical ranking. The interface ranks sample passages and exposes match scores so learners can compare the approaches.
+
+The RAG Workbench connects the pipeline to a document-based question. The source document appears beside the chat, and the learner chooses Vector, BM25, or Hybrid retrieval. The answer is presented with citations to the passages that support it. This makes source tracing visible rather than hidden.
+
+The Pipeline Visualizer shows the complete workflow stage by stage. Upload, extraction, chunking, embedding, storage, querying, retrieval, context assembly, and answer generation can be played or stepped through. The Failure Detective also helps learners examine misses, oversized chunks, and missing knowledge.
+
+Finally, the Experiments view organizes saved configurations and review statuses. RAGScope is designed to connect theory with practice, making retrieval transparent, failures diagnosable, and RAG experimentation accessible to learners.

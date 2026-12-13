@@ -1,0 +1,8 @@
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/audio/01.wav'
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/audio/02.wav'
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/audio/03.wav'
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/audio/04.wav'
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/audio/05.wav'
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/audio/06.wav'
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/audio/07.wav'
+file '/run/media/talmeez/f3e0b4c7-dfb9-4fb8-8a24-d4680c99d547/tools&techniques_project/video/audio/08.wav'

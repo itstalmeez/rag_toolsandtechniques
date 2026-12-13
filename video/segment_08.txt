@@ -1,0 +1,1 @@
+Finally, the Experiments view organizes saved configurations and review statuses. RAGScope is designed to connect theory with practice, making retrieval transparent, failures diagnosable, and RAG experimentation accessible to learners.

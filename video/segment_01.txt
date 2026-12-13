@@ -1,0 +1,1 @@
+RAGScope is an interactive learning and experimentation platform for Retrieval-Augmented Generation. It turns the RAG pipeline from a set of abstract concepts into a visible, practical workflow. Students and developers can upload documents, inspect text processing, compare retrieval methods, and trace answers back to source passages.
